@@ -1,0 +1,8 @@
+# tsh uses only the Python standard library at runtime.
+#
+# External system requirement:
+#   Docker Desktop / Docker CLI
+#
+# Halgorithem dependencies are installed inside the temporary Docker
+# sandbox when you run:
+#   python main.py connect Halgo
